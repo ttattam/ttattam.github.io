@@ -1,0 +1,46 @@
+# robots.txt for ttattam.github.io/sound/
+# Allow all crawlers
+
+User-agent: *
+Allow: /sound/
+Disallow: /sound/api/
+Disallow: /sound/admin/
+Disallow: *.json$
+
+# Sitemap location
+Sitemap: https://ttattam.github.io/sound/sitemap.xml
+
+# Crawl-delay for bots that support it
+Crawl-delay: 1
+
+# Special rules for major search engines
+User-agent: Googlebot
+Allow: /sound/
+
+User-agent: Bingbot
+Allow: /sound/
+
+User-agent: Slurp
+Allow: /sound/
+
+User-agent: DuckDuckBot
+Allow: /sound/
+
+User-agent: Baiduspider
+Allow: /sound/
+
+User-agent: YandexBot
+Allow: /sound/
+
+# Block bad bots
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
